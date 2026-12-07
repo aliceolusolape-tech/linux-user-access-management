@@ -87,8 +87,13 @@ The practical exercise demonstrated how to:
 
 ## Evidence
 
-Screenshots of the practical implementation and command outputs will be added to this repository as supporting evidence.
+Screenshots of the practical implementation and command outputs are available in the evidence folder.
 
+The evidence includes:
+
+* 02 – User Creation and Access Management
+* 03 – User Account Switching
+* 04 – Sudo Group Membership
 ## Learning Reflection
 
 This practical improved my understanding of Linux user administration and access management. It provided hands-on experience with creating user accounts, verifying identities, managing group membership, and assigning administrative privileges.
